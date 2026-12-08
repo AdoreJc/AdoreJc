@@ -14,7 +14,7 @@
 </td><td width="45%" valign="top">
 
 <a href="https://github.com/AdoreJc">
-  <img width="100%" src="https://github-readme-stats-one-bice.vercel.app/api?username=AdoreJc&show_icons=true&hide_border=true" alt="AdoreJc's GitHub stats" />
+  <img width="100%" src="https://github-readme-stats-one-bice.vercel.app/api?username=AdoreJc&show_icons=true&hide_border=true&theme=transparent" alt="AdoreJc's GitHub stats" />
 </a>
 
 </td></tr></table>
